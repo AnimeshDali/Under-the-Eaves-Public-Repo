@@ -1,0 +1,31 @@
+UNDER THE EAVES
+
+A game by Mai Le and Animesh Dali.
+
+Special thanks to Tram Vu, Mai Le and Abhushan Rajbhandari for inspirations and whatnots.
+
+With thanks to the people whose work is in this game.
+
+Godot Engine 4.8
+Made by Juan Linietsky, Ariel Manzur and the Godot community.
+godotengine.org
+MIT license. Its full text, and those of the parts inside it, are under "Godot".
+
+Recordings from Nepal
+Birds, a rooster, dogs, crickets, temple bells, thunder and the crowd around the rath are cut from "Nepal (PS Sounds)" by Sangam Panta, who shares them on Freesound as soundandmelodies.
+freesound.org/people/soundandmelodies/packs/35781
+Released to everybody under CC0 1.0.
+
+Voices of the street sellers
+Animesh Dali, Mai Le and Abhushan Rajbhandari.
+
+Instrument Serif
+The letters on the buttons. Copyright 2022 The Instrument Serif Project Authors.
+github.com/Instrument/instrument-serif
+SIL Open Font License 1.1. Its full text is under "Instrument Serif".
+
+Libraries in the Android app
+AndroidX by the Android Open Source Project, Kotlin and its coroutines by JetBrains. Their texts are under "Android parts". The C++ library is by the LLVM Project. Its text is under "libc++".
+
+Libraries in the Windows game
+Parts of the MinGW-w64 runtime. Its text is under "MinGW".

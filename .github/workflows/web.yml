@@ -1,6 +1,6 @@
-# Puts the web version of the newest release online. Start it after every release:
-#   gh workflow run web.yml
-name: Web demo
+# Puts the web version of the newest release online, and the privacy policy beside it.
+# Start it after every release: gh workflow run web.yml
+name: Web page
 
 on: workflow_dispatch
 
@@ -15,17 +15,19 @@ concurrency:
 jobs:
   web:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     environment:
       name: github-pages
       url: ${{ steps.pages.outputs.page_url }}
     steps:
+      - uses: actions/checkout@v4
       - name: Get the newest web version
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release download --repo "$GITHUB_REPOSITORY" --pattern under-the-eaves-demo-web.zip
-          unzip -q under-the-eaves-demo-web.zip -d site
+          gh release download --repo "$GITHUB_REPOSITORY" --pattern under-the-eaves-web.zip
+          unzip -q under-the-eaves-web.zip -d site
+          cp privacy.html site/
           test -s site/index.html
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3

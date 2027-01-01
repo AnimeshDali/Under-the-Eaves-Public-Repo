@@ -1,0 +1,35 @@
+UNDER THE EAVES: PRIVACY POLICY
+
+In force since 1 January 2027.
+
+This policy is for Under the Eaves, a game by Mai Le and Animesh Dali, on Android, on Windows, on a Mac and in a browser.
+
+The short version
+The game collects nothing about you. It has no accounts, no ads and no tracking, and it sends nothing to us or to anybody else.
+
+What stays on your device
+The game saves the streets you build, a small picture of each one, and your settings. They stay on your device, and we never see them.
+On Android, only this game can open them, and Android deletes them when you remove the game.
+On Windows, they lie in your user folder, under AppData, Roaming, Godot, app_userdata, Under the Eaves. They stay there until you delete that folder.
+On a Mac, they lie in your user folder, under Library, Application Support, Godot, app_userdata, Under the Eaves. They stay there until you delete that folder.
+In a browser, they lie in that browser's storage for the page. Clearing the page's data deletes them.
+
+What the Android app may do
+Appear on top: Android asks you about this if you want to wake the street on your home screen. The game uses it only to draw your street there. It can't see what is on your screen or in other apps.
+Run in the foreground: this keeps a street moving after you wake it. It ends when you put the street back or close it, and Android shows that the game is active for as long as it runs.
+The app doesn't ask for the internet, your location, your contacts, your photos, the camera or the microphone.
+
+Streets you send
+In a browser, you can make a link to a street. The link holds the pieces of the street and nothing about you. It goes only where you send it.
+
+Where you get the game
+The store or website that gives you the game has its own privacy policy. Stores may show us totals, such as how many people installed the game and how often it crashed. These don't tell us who you are.
+
+Children
+The game collects nothing from anybody, and that includes children.
+
+Changes
+If a later version changes any of this, we will change this policy and the date at the top before that version comes out.
+
+Questions
+Write to us at animeshdali01@gmail.com.
